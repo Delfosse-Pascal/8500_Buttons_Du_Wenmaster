@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+  <title>Le site de Pascal Delfosse - Artiste Contemporain</title>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+                          
+<!-- Lier le menu social -->
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+
+<!-- menu social -->              
+  <nav class="social-menu">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+      
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+    </ul> 
+  </nav>
+
+<!-- Lier le fichier JavaScript du menu -->
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    
+</head>
+
+<body>
+
+<!-- Le menu sera injecté ici -->
+<header></header>
+
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: Arial, sans-serif; background:#fefefe; text-align:center; }
+    h1 { color:#444; }
+    .gallery { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+    .gallery img {
+      max-width:200px;
+      max-height:200px;
+      border-radius:12px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.08);
+      box-shadow:0 6px 18px rgba(0,0,0,0.3);
+    }
+    .back-btn {
+      display:inline-block;
+      margin:15px auto;
+      padding:10px 20px;
+      background:#0066cc;
+      color:#fff;
+      border-radius:25px;
+      text-decoration:none;
+      font-weight:bold;
+      box-shadow:0 3px 6px rgba(0,0,0,0.2);
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+    .back-btn:hover {
+      background:#004499;
+      transform:scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <main>
+  <h1>Inventaire du dossier « TexDrakkar »</h1>
+  <p><a href="index.html" class="back-btn">⬅ Retour à l’index</a></p>
+  <h3>Images</h3>
+  <div class="gallery">
+    <img src="TexDrakkar/TexDrakkarDa0.gif" alt="TexDrakkarDa0.gif">
+    <img src="TexDrakkar/TexDrakkarDb0.gif" alt="TexDrakkarDb0.gif">
+    <img src="TexDrakkar/TexDrakkarDc0.gif" alt="TexDrakkarDc0.gif">
+    <img src="TexDrakkar/TexDrakkarDd0.gif" alt="TexDrakkarDd0.gif">
+    <img src="TexDrakkar/TexDrakkarDe0.gif" alt="TexDrakkarDe0.gif">
+    <img src="TexDrakkar/TexDrakkarDf0.gif" alt="TexDrakkarDf0.gif">
+    <img src="TexDrakkar/TexDrakkarDg0.gif" alt="TexDrakkarDg0.gif">
+    <img src="TexDrakkar/TexDrakkarDh0.gif" alt="TexDrakkarDh0.gif">
+    <img src="TexDrakkar/TexDrakkarDi0.gif" alt="TexDrakkarDi0.gif">
+    <img src="TexDrakkar/TexDrakkarLa0.gif" alt="TexDrakkarLa0.gif">
+    <img src="TexDrakkar/TexDrakkarLb0.gif" alt="TexDrakkarLb0.gif">
+    <img src="TexDrakkar/TexDrakkarLc0.gif" alt="TexDrakkarLc0.gif">
+    <img src="TexDrakkar/TexDrakkarLd0.gif" alt="TexDrakkarLd0.gif">
+    <img src="TexDrakkar/TexDrakkarLe0.gif" alt="TexDrakkarLe0.gif">
+    <img src="TexDrakkar/TexDrakkarLf0.gif" alt="TexDrakkarLf0.gif">
+    <img src="TexDrakkar/TexDrakkarLg0.gif" alt="TexDrakkarLg0.gif">
+    <img src="TexDrakkar/TexDrakkarLh0.gif" alt="TexDrakkarLh0.gif">
+    <img src="TexDrakkar/TexDrakkarLi0.gif" alt="TexDrakkarLi0.gif">
+  </div>
+  <p><a href="index.html" class="back-btn">⬅ Retour à l’index</a></p>
+  </main>
+  <hr />
+
+<script>
+    function getRandomPastelColor() {
+        const r = Math.floor(Math.random() * 96 + 160); // 160-255 (pastels plus doux)
+        const g = Math.floor(Math.random() * 96 + 160);
+        const b = Math.floor(Math.random() * 96 + 160);
+        return `rgb(${r}, ${g}, ${b})`;
+    }
+
+    function applyColorTransition(element, newColor) {
+        element.style.transition = 'background-color 5s linear, color 5s linear';
+        element.style.backgroundColor = newColor;
+        
+        if(element === document.body) {
+            element.style.color = getTextColor(newColor);
+        }
+    }
+
+    function getTextColor(bgColor) {
+        const rgb = bgColor.match(/\d+/g);
+        const brightness = (rgb[0] * 299 + rgb[1] * 587 + rgb[2] * 114) / 1000;
+        return brightness > 150 ? 'rgba(20, 20, 20, 0.9)' : 'rgba(255, 255, 255, 0.95)';
+    }
+
+    function changeColors() {
+        // Transition douce du fond
+        applyColorTransition(document.body, getRandomPastelColor());
+        
+        // Transition des cellules avec décalage
+        const cells = document.querySelectorAll('td');
+        let delay = 0;
+        
+        cells.forEach(cell => {
+            setTimeout(() => {
+                applyColorTransition(cell, getRandomPastelColor());
+            }, delay);
+            delay += 200; // Décalage de 200ms entre chaque cellule
+        });
+    }
+
+    // Démarrer le cycle (toutes les 15 secondes)
+    changeColors();
+    setInterval(changeColors, 2000);
+
+    // Style initial
+    document.head.insertAdjacentHTML('beforeend', `
+        <style>
+            body, td {
+                transition: background-color 3s linear, color 3s linear !important;
+            }
+            body {
+                background-color: ${getRandomPastelColor()};
+                color: ${getTextColor(document.body.style.backgroundColor)};
+            }
+            td {
+                background-color: ${getRandomPastelColor()};
+            }
+        </style>
+    `);
+</script>
+   
+   
+   
+</body>
+</html>
+
